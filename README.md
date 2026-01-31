@@ -131,3 +131,4 @@ Free to use and modify
 - Runs continuously until you press 'Q'
 - Performance depends on your system specs and lighting
 - The detection is based on visual patterns and may have false positives in certain conditions
+# Anti-Distraction
